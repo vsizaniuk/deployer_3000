@@ -1,7 +1,7 @@
 FROM postgres:14
 
 ENV DEBIAN_FRONTEND=noninteractive
-ENV POSTGRES_PASSWORD=SinbadTS1815!
+ENV POSTGRES_PASSWORD=***
 
 RUN apt-get update && \
     apt-get install -y git && \
